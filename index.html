@@ -16,22 +16,26 @@
   <meta property="og:description" content="Speak your job. Get a professional quote. Done before you leave the site." />
   <meta property="og:url" content="https://www.sitescript.app" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://www.sitescript.app/og-image.png" />
-  <meta property="og:image:alt" content="SiteScript compass logo" />
+  <meta property="og:image" content="https://www.sitescript.app/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SiteScript compass logo. Talk the job, get the quote." />
+  <meta property="og:site_name" content="SiteScript" />
+  <meta property="og:locale" content="en_GB" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SiteScript | Voice-to-Quote for UK Tradespeople" />
   <meta name="twitter:description" content="Speak your job. Get a professional quote. Done before you leave the site." />
-  <meta name="twitter:image" content="https://www.sitescript.app/og-image.png" />
+  <meta name="twitter:image" content="https://www.sitescript.app/og-card.png" />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
  
-  <!-- Material Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <!-- Material Icons: only the icons used on this page. If you add an icon, add its name to icon_names (keep A-Z order). -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names=add,arrow_forward,auto_awesome,bar_chart,check,check_circle,engineering,flag,group,lock,menu,mic,phone_missed,picture_as_pdf,play_circle,receipt_long,store,verified&display=block" rel="stylesheet" />
  
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -206,7 +210,7 @@
     .hero-login-link:hover { color: var(--white); }
     .trial-renew-note {
       text-align: center;
-      margin: -24px auto 40px;
+      margin: 0 auto 40px;
       max-width: 520px;
       font-size: 13px;
       color: var(--text-dim);
@@ -863,7 +867,7 @@
     <li><a href="#pricing-strip">Pricing</a></li>
     <li><a href="#faq-strip">FAQ</a></li>
     <li><a href="https://app.sitescript.app/login" style="color:var(--text-dim);font-weight:600;margin-right:12px;">Log in</a></li>
-    <li><a href="https://app.sitescript.app/onboarding-1" class="nav-cta">Start your free 7-day trial</a></li>
+    <li><a href="https://app.sitescript.app/onboarding-1" class="nav-cta">Start your free Solo trial</a></li>
   </ul>
   <button class="hamburger" aria-label="Menu">
     <span class="material-symbols-outlined">menu</span>
@@ -888,7 +892,7 @@
       <div class="hero-ctas">
         <a href="https://app.sitescript.app/onboarding-1" class="btn-primary">
           <span class="material-symbols-outlined">arrow_forward</span>
-          Start your free 7-day trial
+          Start your free Solo trial
         </a>
         <a href="#demo" class="btn-secondary">
           <span class="material-symbols-outlined">play_circle</span>
@@ -899,7 +903,7 @@
       <!-- FREE TRIAL HOOK -->
       <div class="hero-free-hook">
         <span class="material-symbols-outlined">check_circle</span>
-        <span><strong>Free for 7 days, then £10/month.</strong> Cancel anytime.</span>
+        <span><strong>Solo: free for 7 days, then £10/month.</strong> Cancel anytime.</span>
       </div>
       <div class="hero-stats">
         <div>
@@ -1060,17 +1064,17 @@
       <div class="feature-card reveal">
         <div class="feature-icon"><span class="material-symbols-outlined">mic</span></div>
         <h3>Voice-to-Quote</h3>
-        <p>Speak your job notes and get a structured, itemised quote back in seconds. Powered by Deepgram transcription and GPT-4o.</p>
+        <p>Speak your job notes and get a structured, itemised quote back in seconds. Powered by Deepgram voice transcription and AI.</p>
       </div>
       <div class="feature-card reveal">
         <div class="feature-icon"><span class="material-symbols-outlined">picture_as_pdf</span></div>
         <h3>Professional PDF Quotes</h3>
-        <p>Clean, branded PDFs with your logo, colours, and contact details. Looks the part from the first job.</p>
+        <p>Clean PDFs with your logo and contact details. Looks the part from the first job.</p>
       </div>
       <div class="feature-card reveal">
         <div class="feature-icon"><span class="material-symbols-outlined">receipt_long</span></div>
         <h3>Invoice Management</h3>
-        <p>Convert any quote to an invoice in one tap. Track paid, unpaid, and overdue — all in one place. Pro feature.</p>
+        <p>Convert any quote to an invoice in one tap. Track paid, unpaid, and overdue — all in one place. On Solo and Pro.</p>
       </div>
       <div class="feature-card reveal">
         <div class="feature-icon"><span class="material-symbols-outlined">store</span></div>
@@ -1085,7 +1089,7 @@
       <div class="feature-card reveal">
         <div class="feature-icon"><span class="material-symbols-outlined">bar_chart</span></div>
         <h3>Quote Analytics</h3>
-        <p>See which jobs you're winning, track monthly earnings, and understand your pipeline. Data that actually helps. Pro feature.</p>
+        <p>See which jobs you're winning, track monthly earnings, and understand your pipeline. Data that actually helps. On Solo and Pro.</p>
       </div>
       <div class="feature-card reveal">
         <div class="feature-icon"><span class="material-symbols-outlined">phone_missed</span></div>
@@ -1105,10 +1109,10 @@
       Pick the plan that fits how many jobs you're quoting. Change any time.
     </p>
     <p style="text-align:center; margin:0 auto 16px; font-family:var(--font-head); font-size:14px; font-weight:600; color:var(--orange);">
-      ✓ Free for 7 days, then £10/month. Cancel anytime.
+      ✓ Solo is free for 7 days, then £10/month. Cancel anytime.
     </p>
     <p class="trial-renew-note">
-      Card taken at checkout. After 7 days the Solo trial renews at £10/month unless you cancel. All prices exclude VAT.
+      Card taken at checkout. After 7 days the Solo trial renews at £10/month unless you cancel. The free trial is Solo only; Pro is £45/month from day one. All prices exclude VAT.
     </p>
     <div class="pricing-cards">
       <div class="pricing-card reveal">
@@ -1117,12 +1121,15 @@
         <div class="pricing-per">per month</div>
         <ul class="pricing-features">
           <li><span class="material-symbols-outlined">check</span> 10 AI voice quotes per month</li>
-          <li><span class="material-symbols-outlined">check</span> Professional PDF output</li>
+          <li><span class="material-symbols-outlined">check</span> Professional PDFs with your logo</li>
+          <li><span class="material-symbols-outlined">check</span> Invoicing: turn any quote into an invoice</li>
+          <li><span class="material-symbols-outlined">check</span> Business analytics</li>
           <li><span class="material-symbols-outlined">check</span> Live UK merchant prices</li>
+          <li><span class="material-symbols-outlined">check</span> Material price library</li>
           <li><span class="material-symbols-outlined">check</span> Client management</li>
           <li><span class="material-symbols-outlined">check</span> Standard email support</li>
         </ul>
-        <a href="https://app.sitescript.app/login?next=%2Fcheckout-payment%3Fplan%3Dsolo" class="btn-secondary" style="display:flex; justify-content:center;">Start your free 7-day trial</a>
+        <a href="https://app.sitescript.app/login?next=%2Fcheckout-payment%3Fplan%3Dsolo" class="btn-secondary" style="display:flex; justify-content:center;">Start your free Solo trial</a>
       </div>
       <div class="pricing-card featured reveal">
         <div class="pricing-badge">Most Popular</div>
@@ -1130,12 +1137,8 @@
         <div class="pricing-price"><sup>£</sup>45</div>
         <div class="pricing-per">per month</div>
         <ul class="pricing-features">
+          <li style="font-weight:600;">Everything in Solo, plus:</li>
           <li><span class="material-symbols-outlined">check</span> Unlimited voice quotes</li>
-          <li><span class="material-symbols-outlined">check</span> Branded PDFs (logo + colours)</li>
-          <li><span class="material-symbols-outlined">check</span> Full invoice management</li>
-          <li><span class="material-symbols-outlined">check</span> Live UK merchant prices</li>
-          <li><span class="material-symbols-outlined">check</span> Material price library</li>
-          <li><span class="material-symbols-outlined">check</span> Analytics dashboard</li>
           <li><span class="material-symbols-outlined">check</span> SiteScript Office missed-call job briefs</li>
           <li><span class="material-symbols-outlined">check</span> Priority support</li>
         </ul>
@@ -1176,7 +1179,7 @@
           <span class="material-symbols-outlined">add</span>
         </button>
         <div class="faq-a">
-          <p>You speak your job notes — scope, materials, labour — in plain English. Deepgram transcribes your voice in real time. GPT-4o then structures the transcript into a clean, itemised estimate. The whole thing takes seconds.</p>
+          <p>You speak your job notes — scope, materials, labour — in plain English. Deepgram transcribes your voice in real time. AI then structures the transcript into a clean, itemised estimate. The whole thing takes seconds.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -1194,7 +1197,7 @@
           <span class="material-symbols-outlined">add</span>
         </button>
         <div class="faq-a">
-          <p>Solo is free for 7 days, then £10/month, with 10 voice quotes per month and live UK merchant prices — ideal if you're just starting out or doing a smaller volume of jobs. Pro is £45/month from day one and gives you unlimited quotes, branded PDFs, invoice management, analytics, SiteScript Office (missed calls turned into job briefs), and priority support.</p>
+          <p>Solo is free for 7 days, then £10/month. You get 10 voice quotes a month, PDFs with your logo, invoicing, analytics, client management and live UK merchant prices — ideal if you're just starting out or doing a smaller volume of jobs. Pro is £45/month from day one (no free trial) and has everything in Solo plus unlimited quotes, SiteScript Office (missed calls turned into job briefs), and priority support.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -1203,7 +1206,7 @@
           <span class="material-symbols-outlined">add</span>
         </button>
         <div class="faq-a">
-          <p>Yes. No contracts, no lock-ins. Cancel from Business Settings any time and you won't be charged again. You keep access until the end of your current billing period. The Solo trial takes a card at checkout and renews at £10/month after 7 days unless you cancel.</p>
+          <p>Yes. No contracts, no lock-ins. Cancel from Business Settings any time and you won't be charged again. You keep access until the end of your current billing period. The Solo free trial takes a card at checkout and renews at £10/month after 7 days unless you cancel.</p>
         </div>
       </div>
       <div class="faq-item">
@@ -1224,10 +1227,10 @@
   <div class="cta-inner">
     <h2>Stop writing quotes at 9pm.</h2>
     <p>Speak the job. Send the quote. Get paid faster.</p>
-    <p class="cta-free-note">Free for 7 days, then £10/month. Cancel anytime.</p>
+    <p class="cta-free-note">Solo is free for 7 days, then £10/month. Cancel anytime.</p>
     <a href="https://app.sitescript.app/onboarding-1" class="btn-dark">
       <span class="material-symbols-outlined">arrow_forward</span>
-      Start your free 7-day trial
+      Start your free Solo trial
     </a>
     <p style="margin-top:16px;"><a href="https://app.sitescript.app/login" class="hero-login-link" style="color:inherit;">Already have an account? Log in</a></p>
   </div>
