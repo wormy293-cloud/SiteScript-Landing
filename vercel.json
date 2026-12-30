@@ -1,0 +1,44 @@
+{
+  "rewrites": [
+    {
+      "source": "/quoting-app-for-builders",
+      "destination": "/quoting-app-for-builders.html"
+    },
+    {
+      "source": "/quoting-app-for-plumbers",
+      "destination": "/quoting-app-for-plumbers.html"
+    },
+    {
+      "source": "/quoting-app-for-electricians",
+      "destination": "/quoting-app-for-electricians.html"
+    },
+    {
+      "source": "/quoting-app-for-landscapers",
+      "destination": "/quoting-app-for-landscapers.html"
+    },
+    {
+      "source": "/voice-to-quote",
+      "destination": "/voice-to-quote.html"
+    },
+    {
+      "source": "/missed-calls-tradespeople",
+      "destination": "/missed-calls-tradespeople.html"
+    },
+    {
+      "source": "/quote-to-invoice",
+      "destination": "/quote-to-invoice.html"
+    },
+    {
+      "source": "/affordable-quoting-software",
+      "destination": "/affordable-quoting-software.html"
+    },
+    {
+      "source": "/ai-receptionist-for-builders",
+      "destination": "/ai-receptionist-for-builders.html"
+    },
+    {
+      "source": "/how-to-quote-a-building-job",
+      "destination": "/how-to-quote-a-building-job.html"
+    }
+  ]
+}
